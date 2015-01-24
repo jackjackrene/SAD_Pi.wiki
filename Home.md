@@ -1,6 +1,5 @@
 Welcome to the SAD_Pi wiki!
-# [Description](https://github.com/jackjackrene/SAD_Pi/wiki/Description)adfgsg
-
+# [Description](https://github.com/jackjackrene/SAD_Pi/wiki/Description)
 
 # Requirements
 
