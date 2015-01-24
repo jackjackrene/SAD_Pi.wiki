@@ -1,9 +1,9 @@
 Welcome to the SAD_Pi wiki!
 # [Description](https://github.com/jackjackrene/SAD_Pi/wiki/i.-Description)
 
-# Requirements
+# [Requirements](https://github.com/jackjackrene/SAD_Pi/wiki/ii.-Requirements)
 
-# Wireframes
+# [Wireframes](https://github.com/jackjackrene/SAD_Pi/wiki/iii.-Wireframes)
 
 # System Users
 
