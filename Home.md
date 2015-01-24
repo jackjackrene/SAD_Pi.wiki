@@ -1,4 +1,5 @@
-Welcome to the SAD_Pi wiki!
+Welcome to the SAD_Pi wiki! Below, you will find links to the descriptions of our project.
+
 # [Description](https://github.com/jackjackrene/SAD_Pi/wiki/i.-Description)
 
 # [Requirements](https://github.com/jackjackrene/SAD_Pi/wiki/ii.-Requirements)
