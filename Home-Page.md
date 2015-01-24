@@ -1,6 +1,0 @@
-Description
-Requirements
-Wireframes
-System Users
-Iterations
-Project Management Plan
