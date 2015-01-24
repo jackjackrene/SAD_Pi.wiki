@@ -5,8 +5,8 @@ Welcome to the SAD_Pi wiki!
 
 # [Wireframes](https://github.com/jackjackrene/SAD_Pi/wiki/iii.-Wireframes)
 
-# System Users
+# [System Users](https://github.com/jackjackrene/SAD_Pi/wiki/iv.-System Users)
 
-# Iterations
+# [Iterations](https://github.com/jackjackrene/SAD_Pi/wiki/v.-Iterations)
 
-# Project Management Plan
+# [Project Management Plan](https://github.com/jackjackrene/SAD_Pi/wiki/vi.-Project Management Plan)
