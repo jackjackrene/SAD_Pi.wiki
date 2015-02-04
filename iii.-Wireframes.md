@@ -1,4 +1,4 @@
 **Main Window**
 
 ***
-image::http://i.imgur.com/I4VVwlW.png[image]
+image::http://i.imgur.com/I4VVwlW.png[test]
