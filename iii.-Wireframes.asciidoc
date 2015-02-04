@@ -2,5 +2,10 @@
 
 image::http://i.imgur.com/I4VVwlW.png[test]
 
-. This section will contain the File Menu of the application. The File Menu will
+. This section will contain the File Menu of the application. The File Menu will contain the following menus: File, Edit, Game, Server, Video. 
+    * The File submenu will be a standard Windows File Menu consisting of Open Target File, Close, etc. 
+    * The Edit submenu will contain a Preferences submenu, as well as Setup and Configuration submenus. These Setup and Configuration submenus will contain options to calibrate the missile, specify paths to necessary files (such as the target file), etc
+    * The Game submenu will contain the option to start a game, stop a game, and will contain a drop-down list of available games (to choose from), as well an option to choose between automatic and manual game modes
+    * The Server submenu will contain options to communicate with the game server
+    * The Video submenu will contain options to start the web camera, stop the web camera, toggle a crosshair overlay, etc
 . 
