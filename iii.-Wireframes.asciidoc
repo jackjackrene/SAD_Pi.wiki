@@ -11,3 +11,8 @@ image::http://i.imgur.com/I4VVwlW.png[test]
 . This window will display server/target info. It will display the list of available targets (as reported by the game server), as well as any other information pertinent to the server client
 . This window will display game information, as reported by the game client. It will display what target is currently being aimed at, the number of missiles left, the hit probability of the next launch, the number of targets hit/missed (independent of what the server reports)
 . This window will display a live video feed of what the web camera is recording. As any standard windows window, there is an option to close/minimize the window (it can be toggle back on through the file menu)
+
+*Manual Control D-Pad*
+image::http://i.imgur.com/UkvULHU.png[D-Pad]
+
+A windows displaying this layout of button will be displayed when the user enters manual mode. The directional pads correspond to the directions in which the missile launcher motors are to move.
