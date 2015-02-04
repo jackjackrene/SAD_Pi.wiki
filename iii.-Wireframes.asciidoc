@@ -1,4 +1,6 @@
 **Main Window**
 
-***
 image::http://i.imgur.com/I4VVwlW.png[test]
+
+. This section will contain the File Menu of the application. The File Menu will
+. 
