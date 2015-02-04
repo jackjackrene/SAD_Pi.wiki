@@ -7,6 +7,5 @@ create a command line interface for our application. Iteration 3 will be the sta
  implementation of a Graphical User Interface. In Iteration 4 we will deal with the Automation
  of the application. Finally, Iteration 5 will deal with the webcam imaging/recognition of the
  targets and game integration while Iteration 6, our last iteration, will be the final competition.
- 
 	#3. Risks/Mitigation
 	#4. Deployment Strategy
