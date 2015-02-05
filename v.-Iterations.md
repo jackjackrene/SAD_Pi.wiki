@@ -24,3 +24,12 @@ Description: Integrate command line software into a graphical user interface wit
 Major Functionality to Complete: Display video and target, display start, stop, load game, and reload buttons, display time, targets remaining, points remaining, and missiles remaining.
 
 Definition of Done: The GUI meets system requirements and can operate based on the functionality of the Command Line Iteration.
+
+#Iteration 4 - Automation
+Iteration Name: Automation
+
+Description: Aim for and hit targets in automatic game playing mode.
+
+Major Functionality to Complete: Read in target files with locations, move missile turret based on locations, and shoot targets.
+
+Definition of Done: When the program detects target locations and aims and shoots at targets.
