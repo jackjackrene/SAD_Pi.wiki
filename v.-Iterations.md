@@ -42,3 +42,12 @@ Description: Detect targets with video and communicate with server
 Major Functionality to Complete: Detect target locations with video, send team name to server, retrieve target files and game list, start game with server, and get information from server when targets are hit.
 
 Definition of Done: Game can detect targets by video and GameClient can communicate with GameServer for all requirements.
+
+#Iteration 6 - Competition
+Iteration Name: Competition
+
+Description: Compete with other teams to get the most points.
+
+Major Functionality to Complete: Optimize code to get the most points for each type of game. 
+
+Definition of Done: We get the most points we can with the software we created.
