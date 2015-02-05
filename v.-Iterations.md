@@ -33,3 +33,12 @@ Description: Aim for and hit targets in automatic game playing mode.
 Major Functionality to Complete: Read in target files with locations, move missile turret based on locations, and shoot targets.
 
 Definition of Done: When the program detects target locations and aims and shoots at targets.
+
+#Iteration 5 - Imaging / Game Integration
+Iteration Name: Imaging / Game Integration
+
+Description: Detect targets with video and communicate with server
+
+Major Functionality to Complete: Detect target locations with video, send team name to server, retrieve target files and game list, start game with server, and get information from server when targets are hit.
+
+Definition of Done: Game can detect targets by video and GameClient can communicate with GameServer for all requirements.
