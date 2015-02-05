@@ -1,4 +1,4 @@
-Welcome to the SAD_Pi wiki! Below, you will find links to the descriptions of our project.
+Welcome to the SAD Pi wiki! Sad Pi is our Seek and Destroy Missile Launcher game, brought to you by team Desperate Housewives. Below, you will find links to the descriptions of our project.
 
 # [Description](https://github.com/jackjackrene/SAD_Pi/wiki/i.-Description)
 
