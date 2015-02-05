@@ -15,3 +15,12 @@ Description: Create a working GameClient that works on the command line.
 Major Functionality to Complete: Start and stop the game, move the missile launcher, shoot missiles by user prompts on the command line.
 
 Definition of Done: User prompts on the command line are read correctly by the software and executed correctly.
+
+#Iteration 3 - GUI
+Iteration Name: GUI
+
+Description: Integrate command line software into a graphical user interface with features added for Operator to interface with.
+
+Major Functionality to Complete: Display video and target, display start, stop, load game, and reload buttons, display time, targets remaining, points remaining, and missiles remaining.
+
+Definition of Done: The GUI meets system requirements and can operate based on the functionality of the Command Line Iteration.
