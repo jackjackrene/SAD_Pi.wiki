@@ -17,3 +17,9 @@ image::http://i.imgur.com/I4VVwlW.png[test]
 image::http://i.imgur.com/UkvULHU.png[D-Pad]
 
 A windows displaying this layout of button will be displayed when the user enters manual mode. The directional pads correspond to the directions in which the missile launcher motors are to move.
+
+**Modal Window for Missile Launcher Selection**
+
+image::http://i.imgur.com/ywatatr.png[MLS]
+
+A modal window that requests user to select which type of missile launcher they are using for the game. Currently there are two options: Mock and Dream Cheeky.
