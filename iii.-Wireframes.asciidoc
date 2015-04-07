@@ -2,21 +2,19 @@
 
 image::http://i.imgur.com/LFscaBU.png[test]
 
-. This section will contain the File Menu of the application. The File Menu will contain the following menus: File, Edit, Game, Server, Video. 
+. This section will contain the File Menu of the application. The File Menu will contain the following menus: File, Edit, Game, Server, Video.
+image::http://i.imgur.com/4WkojHZ.png[file] 
     * The File submenu will be a standard Windows File Menu consisting of Open Target File, Close, etc. 
+image::http://i.imgur.com/6am9oKz.png[edit]
     * The Edit submenu will contain a Preferences submenu, as well as Setup and Configuration submenus. These Setup and Configuration submenus will contain options to calibrate the missile, specify paths to necessary files (such as the target file), etc
+image::http://i.imgur.com/yhDC9K1.png[game]
     * The Game submenu will contain the option to start a game, stop a game, and will contain a drop-down list of available games (to choose from), as well an option to choose between automatic and manual game modes
+image::http://i.imgur.com/XIQJeoa.png[server]
     * The Server submenu will contain options to communicate with the game server
-    * The Video submenu will contain options to start the web camera, stop the web camera, toggle a crosshair overlay, etc
+
 . This window will display server/target info. It will display the list of available targets (as reported by the game server), as well as any other information pertinent to the server client
 . This window will display game information, as reported by the game client. It will display what target is currently being aimed at, the number of missiles left, the hit probability of the next launch, the number of targets hit/missed (independent of what the server reports)
 . This window will display a live video feed of what the web camera is recording. As any standard windows window, there is an option to close/minimize the window (it can be toggle back on through the file menu)
-
-**Manual Control D-Pad**
-
-image::http://i.imgur.com/UkvULHU.png[D-Pad]
-
-A windows displaying this layout of button will be displayed when the user enters manual mode. The directional pads correspond to the directions in which the missile launcher motors are to move.
 
 **Modal Window for Missile Launcher Selection**
 
