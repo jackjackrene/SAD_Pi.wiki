@@ -2,8 +2,9 @@
 
 image::http://i.imgur.com/LFscaBU.png[test]
 
-. This section will contain the File Menu of the application. The File Menu will contain the following menus: File, Edit, Game, Server, Video.
 image::http://i.imgur.com/4WkojHZ.png[file] 
+
+. This section will contain the File Menu of the application. The File Menu will contain the following menus: File, Edit, Game, Server, Video.
     * The File submenu will be a standard Windows File Menu consisting of Open Target File, Close, etc. 
 image::http://i.imgur.com/6am9oKz.png[edit]
     * The Edit submenu will contain a Preferences submenu, as well as Setup and Configuration submenus. These Setup and Configuration submenus will contain options to calibrate the missile, specify paths to necessary files (such as the target file), etc
