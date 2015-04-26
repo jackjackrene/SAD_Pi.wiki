@@ -12,4 +12,4 @@ Below is the UML class diagram for the User Interface and all associated classes
 # Sequence Diagram
 Below is the UML Sequence Diagram for the GUI.
 
-![](http://i.imgur/com/XIqsU6v.png)
+![](http://i.imgur.com/XIqsU6v.png)
