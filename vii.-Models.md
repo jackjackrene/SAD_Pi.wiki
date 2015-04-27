@@ -8,12 +8,10 @@ Below are the UML class diagrams for the initial command line iteration.
 Below is the UML class diagram for the User Interface and all associated classes. 
 
 ![](http://i.imgur.com/ntQTKFn.png)
-
 # Sequence Diagram
 Below is the UML Sequence Diagram for the GUI.
 
 ![](http://i.imgur.com/XIqsU6v.png)
-
 # Activity Diagram
 Below is the UML Activity Diagram for the GUI. 
 ![](http://i.imgur.com/tVAaWlC.png)
