@@ -13,3 +13,7 @@ Below is the UML class diagram for the User Interface and all associated classes
 Below is the UML Sequence Diagram for the GUI.
 
 ![](http://i.imgur.com/XIqsU6v.png)
+
+# Activity Diagram
+Below is the UML Activity Diagram for the GUI. 
+![](http://i.imgur.com/tVAaWlC.png)
