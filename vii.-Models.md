@@ -11,3 +11,6 @@ Below is the UML Sequence Diagram for the GUI.
 # Activity Diagram
 Below is the UML Activity Diagram for the GUI. 
 ![](http://i.imgur.com/tVAaWlC.png)
+# Component Diagram
+Below is the Component Diagram for the Main Window View Model.
+![](http://i.imgur.com/YyptRdR.png)
