@@ -14,3 +14,9 @@ Below is the UML Activity Diagram for the GUI.
 # Component Diagram
 Below is the Component Diagram for the Main Window View Model.
 ![](http://i.imgur.com/YyptRdR.png)
+# Activity Diagram - video detection
+Below is the Activity Diagram for Jackie's personal project - video detection.
+![](http://i.imgur.com/oguI1RY.png)
+# UML Diagram - video detection
+Below is the UML Diagram for Jackie's personal project - video detection.
+![](http://i.imgur.com/vM9n1m4.png)
