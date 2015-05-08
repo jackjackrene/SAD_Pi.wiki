@@ -30,5 +30,5 @@ Below is the UML Activity Diagram for Eric's personal project - target prioritiz
 Below is the UML Activity for the GameStrategy personal project (Jorge)
 ![](http://i.imgur.com/lVkOvNw.png)
 #UML Class Diagram for GameStrategy and GameStrategyFactory
-Below is the UML Class diagram for the GameStrategy and GameStrategyFactory
+Below is the UML Class diagram for the GameStrategy and GameStrategyFactory (Jorge)
 ![](http://i.imgur.com/55V6BhL.png)
